@@ -1,0 +1,6 @@
+{
+    "name": "gamestore/app",
+    "require": {
+        "php": ">=8.0"
+    }
+}
